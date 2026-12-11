@@ -50,7 +50,7 @@
 ## 🔥 Contribution Graph
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Shreyvora40&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
+  <img src="https://ghchart.rshah.org/0e75b6/Shreyvora40" alt="Contribution graph" width="90%" />
 </div>
 
 ## 🤝 Connect With Me
